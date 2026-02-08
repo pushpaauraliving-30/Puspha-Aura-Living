@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pushpa Aura Living</title>
+    <meta
+      name="description"
+      content="Pushpa Aura Living – Ethical procurement of healthy aura living products from mountain regions. Bulk orders only."
+    />
+
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #222;
+        line-height: 1.6;
+        background-color: #ffffff;
+      }
+
+      /* ===== HEADER / LOGO ===== */
+      header {
+        background: #ffffff;
+        border-bottom: 1px solid #e5e5e5;
+        padding: 20px 0;
+        text-align: center;
+      }
+
+      .logo img {
+        max-width: 200px;
+        height: 220px;
+      }
+
+      /* ===== HERO ===== */
+      .hero {
+        background: #f3f8f5;
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+        margin-bottom: 10px;
+        color: #2e6b4f;
+      }
+
+      .hero p {
+        font-size: 18px;
+        margin: 0;
+        color: #444;
+      }
+
+      /* ===== CONTENT ===== */
+      .container {
+        max-width: 1100px;
+        margin: auto;
+        padding: 40px 20px;
+      }
+
+      h2,
+      h3 {
+        color: #2e6b4f;
+      }
+
+      .section {
+        margin-bottom: 40px;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      /* ===== CONTACT BOX ===== */
+      .contact-box {
+        background: #f9f9f9;
+        border: 1px solid #ddd;
+        padding: 30px;
+        border-radius: 8px;
+        text-align: center;
+      }
+
+      .contact-box a {
+        display: block;
+        margin: 10px 0;
+        color: #2e6b4f;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .contact-box a:hover {
+        text-decoration: underline;
+      }
+
+      /* ===== FOOTER ===== */
+      footer {
+        background: #2e6b4f;
+        color: #fff;
+        text-align: center;
+        padding: 18px;
+        font-size: 14px;
+      }
+
+      /* ===== MOBILE ===== */
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 26px;
+        }
+
+        .hero p {
+          font-size: 16px;
+        }
+
+        .logo img {
+          max-width: 130px;
+        }
+      }
+      .about-section {
+        position: relative;
+        background-image: url("assets/img/background/mountain.jpeg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 60px 40px;
+        border-radius: 10px;
+        color: #ffffff;
+        overflow: hidden;
+      }
+
+      /* Dark overlay for readability */
+      .about-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.55);
+        z-index: 0;
+      }
+
+      /* Content above overlay */
+      .about-section h2,
+      .about-section p {
+        position: relative;
+        z-index: 1;
+        color: #ffffff;
+      }
+
+      /* Improve spacing */
+      .about-section p {
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      /* Mobile optimization */
+      @media (max-width: 600px) {
+        .about-section {
+          padding: 40px 20px;
+        }
+      }
+      /* ===== COMMON IMAGE SECTION STYLE ===== */
+      .image-section {
+        position: relative;
+        background-image: url("assets/img/background/website_image.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 60px 40px;
+        border-radius: 10px;
+        color: #ffffff;
+        overflow: hidden;
+        margin-bottom: 40px;
+      }
+
+      /* Dark overlay */
+      .image-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 0;
+      }
+
+      /* Content above overlay */
+      .image-section h2,
+      .image-section p,
+      .image-section ul,
+      .image-section li {
+        position: relative;
+        z-index: 1;
+        color: #ffffff;
+      }
+
+      /* Improve list spacing */
+      .image-section ul {
+        margin-top: 15px;
+      }
+
+      .image-section li {
+        margin-bottom: 10px;
+        font-size: 16px;
+      }
+
+      /* Mobile optimization */
+      @media (max-width: 600px) {
+        .image-section {
+          padding: 40px 20px;
+        }
+      }
+      /* ===== SERVICES SECTION (BLACK THEME) ===== */
+      .services-section {
+        background: #0f0f0f;
+        color: #ffffff;
+        padding: 60px 40px;
+        border-radius: 10px;
+      }
+
+      .services-section h2 {
+        color: #ffffff;
+      }
+
+      .services-section ul {
+        margin-top: 20px;
+      }
+
+      .services-section li {
+        margin-bottom: 12px;
+        font-size: 16px;
+      }
+
+      /* ===== CONTACT SECTION WITH IMAGE ===== */
+      .contact-image-section {
+        position: relative;
+        background-image: url("assets/img/background/footer_image.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        padding: 60px 40px;
+        border-radius: 12px;
+        overflow: hidden;
+        text-align: center;
+      }
+
+      /* Dark overlay */
+      .contact-image-section::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 0;
+      }
+
+      /* Content above overlay */
+      .contact-image-section h3,
+      .contact-image-section p,
+      .contact-image-section a {
+        position: relative;
+        z-index: 1;
+        color: #ffffff;
+      }
+
+      .contact-image-section a {
+        display: block;
+        margin: 12px 0;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .contact-image-section a:hover {
+        text-decoration: underline;
+      }
+
+      /* Mobile optimization */
+      @media (max-width: 600px) {
+        .services-section,
+        .contact-image-section {
+          padding: 40px 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">
+        <img
+          src="assets/img/logo/vimal_logo.jpeg"
+          alt="Pushpa Aura Living Logo"
+        />
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1><b>Pushpa Aura Living</b></h1>
+      <p>
+        Your Partner for Healthy Aura Living Products & Ethical Business Growth
+      </p>
+    </section>
+
+    <!-- CONTENT -->
+    <div class="container">
+      <section class="section about-section">
+        <h2>About Us</h2>
+        <p>
+          <b>Pushpa Aura Living</b> is a solo consultancy led by Verse Vimal
+          Manoharan. We procure healthy food products from mountains—ideal for
+          overall living and well-being of all humankind—based on personal
+          conversations, clear orders, and full compliance.
+        </p>
+        <p>
+          As a solo trekker sourcing from trusted Indian locations, we connect
+          manufacturers with buyers, offering guidance to expand production
+          across industries.
+        </p>
+        <p>
+          <b>Important:</b> We are a one-person operation. Contact us
+          <b>only if you are ready to place an order</b> or discuss a specific
+          project.
+        </p>
+        <p><b>MSME Udyam Registration:</b> UDYAM-TN-35-0049662</p>
+      </section>
+
+      <section class="section image-section">
+        <h2>Company Story</h2>
+        <p>
+          My trekking adventures across India revealed a simple truth:
+          <b>True wealth is health.</b>
+        </p>
+        <p>
+          As Verse Vimal Manoharan, founder and CEO of
+          <b>Pushpa Aura Living</b>, I started this solo venture to procure and
+          support healthy Aura living products worldwide.
+        </p>
+      </section>
+
+      <section class="section image-section">
+        <h2>Our Values</h2>
+        <ul>
+          <li>
+            <b>Long-term Stability:</b> Enduring partnerships over quick wins.
+          </li>
+          <li><b>Visual Transparency:</b> Clear documentation.</li>
+          <li><b>Safety First:</b> Well-being of all stakeholders.</li>
+          <li><b>Continuous Innovation:</b> Learning and improvement.</li>
+          <li><b>Win-Win Collaboration:</b> Mutual success.</li>
+        </ul>
+      </section>
+
+      <section class="section services-section">
+        <h2>Services</h2>
+        <ul>
+          <li>
+            <b>Procurement:</b> Healthy food products from mountain regions.
+          </li>
+          <li><b>Consulting:</b> Personal order handling.</li>
+          <li><b>Manufacturing Support:</b> Ethical scaling.</li>
+        </ul>
+      </section>
+
+      <section class="contact-image-section">
+        <h3>Contact – Bulk Orders & Specific Projects Only</h3>
+        <p>
+          Buyers can check available products by calling or emailing us
+          directly.
+        </p>
+        <a href="tel:+917411774788">📞 +91 7411774788</a>
+        <a href="mailto:pushpaauraliving@gmail.com"
+          >📧 pushpaauraliving@gmail.com</a
+        >
+        <a href="https://wa.me/message/A6DZSBM3ZZFWM1" target="_blank"
+          >💬 WhatsApp Business</a
+        >
+        <a href="https://www.instagram.com/pushpa_aura_living" target="_blank"
+          >📸 Instagram</a
+        >
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer><b>Pushpa Aura Living</b> – Health is the Best Wealth.</footer>
+  </body>
+</html>
